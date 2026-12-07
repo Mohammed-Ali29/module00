@@ -1,0 +1,28 @@
+MESSAGE 1 
+- Tool used: claude, haiku 5.5 on low effort 
+- Original prompt: write me an email for my boss
+- Result: The Ai asked for context regarding the email topic 
+- Improved prompt: Im a Project manager at Lumio, a 40-person company that makes lamps and
+light fittings, Lumio is moving its headquarters to the planet Magrathea, and you have
+decided to follow: you are moving in 5 weeks
+At work You are in charge of launching the AUBE range of lamps for the client
+Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing
+is going to plan write an email for my boss marek asking for : the exact date , what the employees should prepare, and what is covered by the company keep it short and polite and give a subject line give me the answer in a code block
+- Result:The ai wrote a short email asking my manager marek about the exact date of the move what is covered by the company and what needs to be prepared by the employes
+- What made the difference: giving context of who i am and my relationship with marek and the subject of my question had the AI in clear picture of what exactly we want from the email 
+
+MESSAGE 2 
+- Tool used: claude haiku 5.5 on low effort
+- Original prompt: dinner idea
+- Result:A lemon-garlic chicken thighs dinner with potatoes and a yogurt-cucumber salad, not tailored to my household or situation
+- Improved prompt: im planning to cook for a house of 4 me, my partner and my kids ,aged 9 and 6, give me a dinner idea, quick to make between two moving boxes
+- Result:The AI gave me a short preparation time meal( CREAMY tomato pot ) that is fit for both kids and adults since its a soup. 
+- What made the difference: Giving the AI information about who im cooking for and my circumstances, made it tailor the dish for the intended people 
+
+MESSAGE 3 
+- Tool used: CLaude haiku 5.5 low effort 
+- Original prompt: explain pensions 
+- Result: A long explanation without simplifying the term, that is not adapted for any people 
+- Improved Prompt: Explain pension in simple terms to a 9 year old who is asking their grandfather why is he not working
+- Result:A short, simple script that is easy to understand by kids.
+- What made the difference: Telling the AI to explain the topic in simple terms for a certian audiance. made it use simpler terms  
